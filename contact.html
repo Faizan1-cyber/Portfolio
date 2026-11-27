@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contact | Faizan Mughal (Max)</title>
+<meta name="description" content="Contact Faizan Mughal (Max), WordPress frontend developer in Lahore, about full time roles and projects.">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap');
+html{scroll-behavior:smooth}
+html,body{overflow-x:clip}
+.mxsite{font-family:'Outfit',sans-serif;background:#FAF8F5;color:#111;line-height:1.6;font-size:17px;width:100vw;margin-left:calc(50% - 50vw)}
+.mxsite *{box-sizing:border-box}
+.mxsite a{text-decoration:none;color:inherit}
+.mxwrap{width:min(1340px,calc(100% - 48px));max-width:1340px;margin:0 auto;padding:0}
+.mxnav{position:sticky;top:0;z-index:50;background:rgba(250,248,245,.88);backdrop-filter:blur(12px);border-bottom:1px solid #E8E2DB}
+.mxnavin{display:flex;align-items:center;justify-content:space-between;height:72px}
+.mxlogo{font-weight:700;font-size:26px}
+.mxlogo span{color:#C4553A}
+.mxlinks{display:flex;align-items:center;gap:32px;font-size:15px;font-weight:500}
+.mxsite .mxlinks a:hover,.mxsite .mxlinks a.mxactive{color:#C4553A}
+.mxbtn{display:inline-block;padding:14px 28px;border-radius:999px;background:#C4553A;color:#fff!important;font-weight:600;font-size:15px;transition:transform .2s}
+.mxbtn:hover{transform:translateY(-2px)}
+.mxbadge{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid #E8E2DB;padding:8px 16px;border-radius:999px;font-size:14px;font-weight:500;text-align:left}
+.mxbadge b{font-weight:700}
+.mxbadge i{flex:none;width:8px;height:8px;border-radius:50%;background:#2DB35D;animation:mxpulse 2s infinite}
+@keyframes mxpulse{0%{box-shadow:0 0 0 0 rgba(45,179,93,.5)}70%,100%{box-shadow:0 0 0 8px rgba(45,179,93,0)}}
+@media(prefers-reduced-motion:reduce){.mxbadge i{animation:none}}
+.mxhero{padding:64px 0 24px;text-align:center;background-image:linear-gradient(#EFE9E2 1px,transparent 1px),linear-gradient(90deg,#EFE9E2 1px,transparent 1px);background-size:48px 48px}
+.mxsite .mxhero h1{font-size:clamp(44px,5.4vw,64px);line-height:1.08;margin:24px auto 16px;max-width:820px;font-weight:700;letter-spacing:-.025em;overflow-wrap:break-word;color:#111}
+.mxsite .mxhero h1 span{color:#C4553A}
+.mxhero p{font-size:19px;color:#444;max-width:600px;margin:0 auto}
+.mxlabel{color:#C4553A;font-weight:600;font-size:14px;letter-spacing:1.5px;text-transform:uppercase}
+.mxsite h2{font-size:clamp(30px,4.2vw,40px);line-height:1.1;margin:10px 0 14px;font-weight:700;letter-spacing:-.02em;color:#111}
+.mxsplit{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px;padding:48px 0 96px;align-items:start}
+.mxsite .mxinfo p{color:#555;margin:0 0 22px}
+.mxsite .mxinfo a{display:flex;flex-direction:column;background:#fff;border:1px solid #E8E2DB;border-radius:16px;padding:16px 20px;font-weight:600;margin-bottom:12px;overflow-wrap:anywhere;transition:transform .2s,border-color .2s}
+.mxsite .mxinfo a:hover{transform:translateY(-2px);border-color:#C4553A}
+.mxinfo small{color:#C4553A;font-size:12px;letter-spacing:1.2px;text-transform:uppercase}
+.mxform{display:grid;grid-template-columns:1fr 1fr;gap:18px;background:#fff;border:1px solid #E8E2DB;border-radius:24px;padding:36px;box-shadow:0 20px 50px rgba(0,0,0,.06)}
+.mxform label{display:block;font-weight:600;font-size:14px;margin:0 0 6px;color:#111}
+.mxform .mxfull{grid-column:1/-1}
+.mxsite .mxform input,.mxsite .mxform select,.mxsite .mxform textarea{display:block;width:100%;height:54px!important;padding:0 18px!important;background:#FAF8F5!important;border:1.5px solid #E8E2DB!important;border-radius:14px!important;font-family:inherit;font-weight:500;font-size:16px;color:#111!important;box-shadow:none}
+.mxsite .mxform textarea{height:150px!important;padding:14px 18px!important;resize:vertical}
+.mxsite .mxform input:focus,.mxsite .mxform select:focus,.mxsite .mxform textarea:focus{outline:0;background:#fff!important;border-color:#C4553A!important;box-shadow:0 0 0 4px rgba(196,85,58,.14)}
+.mxsite .mxform button.mxbtn{width:100%;padding:18px 28px!important;font-family:inherit;font-size:16px;background:#C4553A!important;color:#fff!important;border:0!important;border-radius:999px!important;cursor:pointer}
+.mxsite .mxform button.mxbtn:disabled{opacity:.6;cursor:wait}
+.mxmsg{margin:0;padding:14px 18px;border-radius:14px;font-weight:500;font-size:15px}
+.mxmsg:empty{display:none}
+.mxok{background:#EAF7EF;color:#1E7A43}
+.mxerr{background:#FDECEA;color:#B3261E}
+.mxbar{background:#0E0E0E;color:#8a8a8a;padding:28px 0;font-size:14px}
+.mxbarin{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.mxsite .mxbar a{margin-left:20px;color:#CFCFCF}
+.mxsite .mxbar a:hover{color:#C4553A}
+@media(max-width:900px){
+.mxlinks a:not(.mxbtn){display:none}
+.mxlinks .mxbtn{padding:10px 20px;font-size:14px}
+.mxsite .mxhero h1{font-size:clamp(34px,9vw,52px);letter-spacing:-.02em}
+.mxhero{padding:48px 0 16px}
+.mxhero p{font-size:17px}
+.mxsplit{grid-template-columns:1fr;padding:32px 0 64px}
+.mxform{padding:24px 18px}
+}
+@media(max-width:600px){
+.mxbadge{align-items:flex-start;border-radius:18px;padding:10px 14px;font-size:13px;line-height:1.45}
+.mxbadge i{margin-top:6px}
+.mxform{grid-template-columns:1fr}
+.mxsite .mxbar a{margin:0 16px 0 0}
+}
+/* outside Elementor: stop the full width trick cropping the page edges */
+.mxsite{width:100%!important;margin-left:0!important}
+</style>
+</head>
+<body style="margin:0">
+
+<div class="mxsite">
+<div class="mxnav"><div class="mxwrap mxnavin">
+<a class="mxlogo" href="index.html">MAX<span>.</span></a>
+<div class="mxlinks"><a href="index.html#mxwork">Work</a><a href="index.html#mxskills">Skills</a><a href="index.html#mxabout">About</a><a class="mxactive" href="contact.html">Contact</a><a class="mxbtn" href="#mxform">Hire me</a></div>
+</div></div>
+
+<section class="mxhero"><div class="mxwrap">
+<span class="mxbadge"><i></i><span><b>Available for work.</b> Full-time WordPress roles, remote or Lahore.</span></span>
+<h1>Hiring a WordPress developer? <span>Let’s talk.</span></h1>
+<p>Tell me about the role and your team. I reply within one working day, and I already work UK hours.</p>
+</div></section>
+
+<div class="mxwrap mxsplit">
+<div class="mxinfo">
+<div class="mxlabel">Direct contact</div>
+<h2>Prefer to reach me directly?</h2>
+<p>Use any of these, or send the form and I will get back to you.</p>
+<a href="mailto:maxwebdev17@gmail.com"><small>Email</small>maxwebdev17@gmail.com</a>
+<a href="https://www.linkedin.com/in/faizan-mughal-83203541b" target="_blank" rel="noopener"><small>LinkedIn</small>Faizan Mughal</a>
+<a href="cv.pdf" target="_blank" rel="noopener"><small>CV</small>Download as PDF</a>
+<a href="index.html#mxwork"><small>Portfolio</small>See my recent work</a>
+</div>
+
+<form class="mxform" id="mxform" action="https://formspree.io/f/xeagdwzd" method="POST">
+<div><label for="mxname">Name</label><input id="mxname" name="name" type="text" autocomplete="name" required></div>
+<div><label for="mxemail">Email</label><input id="mxemail" name="email" type="email" autocomplete="email" required></div>
+<div><label for="mxrole">I am a</label><select id="mxrole" name="role" required><option value="">Choose one</option><option>Recruiter</option><option>Hiring manager</option><option>Business owner</option><option>Other</option></select></div>
+<div><label for="mxopportunity">Opportunity</label><select id="mxopportunity" name="opportunity" required><option value="">Choose one</option><option>Full time role</option><option>Part time role</option><option>Contract</option><option>Freelance project</option></select></div>
+<div><label for="mxsetup">Work setup</label><select id="mxsetup" name="setup" required><option value="">Choose one</option><option>Remote</option><option>Onsite in Lahore</option><option>Hybrid</option><option>Open to discuss</option></select></div>
+<div><label for="mxtimeline">Timeline</label><select id="mxtimeline" name="timeline" required><option value="">Choose one</option><option>Immediately</option><option>Within a month</option><option>In one to three months</option><option>Just exploring</option></select></div>
+<div class="mxfull"><label for="mxmessage">Message</label><textarea id="mxmessage" name="message" placeholder="Tell me about the role and your company" required></textarea></div>
+<button class="mxbtn mxfull" type="submit">Send message</button>
+<p class="mxmsg mxfull" id="mxstatus" role="status"></p>
+</form>
+</div>
+
+<div class="mxbar"><div class="mxwrap mxbarin">
+<span>© 2026 Max. Built with WordPress and Elementor.</span>
+<span><a href="index.html">Portfolio</a><a href="https://www.linkedin.com/in/faizan-mughal-83203541b" target="_blank" rel="noopener">LinkedIn</a><a href="cv.pdf" target="_blank" rel="noopener">Download CV</a></span>
+</div></div>
+</div>
+
+<script>
+(function(){
+var f=document.getElementById('mxform'),m=document.getElementById('mxstatus'),b=f.querySelector('button');
+f.addEventListener('submit',function(e){
+e.preventDefault();b.disabled=true;b.textContent='Sending';
+fetch(f.action,{method:'POST',body:new FormData(f),headers:{Accept:'application/json'}})
+.then(function(r){if(!r.ok)throw new Error('failed');f.reset();m.className='mxmsg mxfull mxok';m.textContent='Thank you, your message is in. I will reply within one working day.'})
+.catch(function(){m.className='mxmsg mxfull mxerr';m.textContent='Something went wrong. Please email me directly at maxwebdev17@gmail.com.'})
+.finally(function(){b.disabled=false;b.textContent='Send message'});
+});
+})();
+</script>
+</body>
+</html>
